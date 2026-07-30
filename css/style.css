@@ -88,6 +88,55 @@ header{
     color:#ffd43b;
 }
 
+.menu-icon{
+    display:none;
+    font-size:32px;
+    cursor:pointer;
+    color:#fff;
+}
+
+/* Mobile */
+@media (max-width:768px){
+
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 20px;
+    position:relative;
+}
+
+.menu-icon{
+    display:block;
+}
+
+.nav-links{
+    display:none;
+    flex-direction:column;
+    position:absolute;
+    top:70px;
+    left:0;
+    width:100%;
+    background:#1565f9;
+    text-align:center;
+    list-style:none;
+    padding:15px 0;
+}
+
+.nav-links.active{
+    display:flex;
+}
+
+.nav-links li{
+    margin:15px 0;
+}
+
+.nav-links a{
+    color:white;
+    text-decoration:none;
+    font-size:18px;
+}
+}
 /* ==========================
    HERO SECTION
 ========================== */
@@ -144,6 +193,12 @@ header{
     object-fit:cover;
     box-shadow:0 10px 30px rgba(0,0,0,.2);
 }
+
+
+
+
+
+
 
 /* ==========================
    BUTTON
@@ -581,10 +636,14 @@ footer p{
     .hero{
         flex-direction:column-reverse;
         text-align:center;
+        padding: 120px 20px 60px;
     }
 
     .hero-text p{
         text-align:center;
+        margin-bottom: 30px;
+        line-height: 1.8;
+        font-size: 18px;
     }
 
     .hero-image img{
@@ -609,10 +668,13 @@ footer p{
 
     .hero-text h1{
         font-size:42px;
+        margin-bottom: 10px;
     }
 
     .hero-text h2{
         font-size:26px;
+        line-height: 1.4;
+        margin-bottom: 30px;
     }
 
     .section-title{
